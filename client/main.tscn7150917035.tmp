@@ -1,0 +1,23 @@
+[gd_scene load_steps=3 format=3 uid="uid://boylbavnit4nc"]
+
+[ext_resource type="Script" uid="uid://ho1jbmx0tf6m" path="res://main.gd" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://cjpkswntkwsf2" path="res://classes/log/log.gd" id="2_0xm2m"]
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_ig7tw")
+
+[node name="Log" type="RichTextLabel" parent="."]
+layout_mode = 0
+offset_left = 123.0
+offset_top = 213.0
+offset_right = 1037.0
+offset_bottom = 544.0
+script = ExtResource("2_0xm2m")
+metadata/_custom_type_script = "uid://cjpkswntkwsf2"
+
+[node name="LineEdit" type="LineEdit" parent="."]
+layout_mode = 0
+offset_right = 1144.0
+offset_bottom = 45.0
